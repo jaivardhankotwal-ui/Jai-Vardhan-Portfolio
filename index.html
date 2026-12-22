@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jai Vardhan Dev Kotwal | Software Developer</title>
-    <!-- Connects your external CSS file to this HTML file -->
+    <title>Jai Vardhan Dev Kotwal | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,9 +11,8 @@
     <!-- Top Navigation Bar -->
     <header>
         <nav class="navbar">
-            <div class="logo">JVDK.</div>
+            <a href="#home" class="logo">JVDK.</a>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -23,79 +21,107 @@
         </nav>
     </header>
 
-    <!-- Main Single-Page Content -->
+    <!-- Main Page Content -->
     <main>
+
         <!-- Hero Section -->
         <section id="home" class="hero">
-            <p class="greeting">Hello, I am</p>
+            <p class="tag">Hello, I am</p>
             <h1>Jai Vardhan Dev Kotwal</h1>
-            <h2>A Software Developer</h2>
-            <p class="summary">
-                Driven by curiosity and a passion for building clean, impactful technology. 
-                Every complex problem is an opportunity to learn, innovate, and write code 
-                that turns ambitious ideas into reality—one line at a time.
+            <p class="subtitle">BTech AI &amp; ML Student at Newton School of Technology</p>
+            <p class="hero-text">
+                I enjoy learning how software and AI systems work from the ground up,
+                building clean web pages, and writing Python scripts to solve real problems.
             </p>
-            <a href="#projects" class="btn">Explore My Work</a>
+            <a href="#projects" class="btn">View My Projects</a>
         </section>
 
-        <!-- About Section -->
+        <!-- About Me Section -->
         <section id="about" class="section">
             <h2 class="section-title">About Me</h2>
-            <div class="about-card">
+            <div class="card">
                 <p>
-                    I am a dedicated software developer focused on problem-solving, artificial intelligence, 
-                    and modern web technologies. I believe that consistency, logical thinking, and a positive 
-                    mindset are the core foundations of great engineering. Whether I am writing Python algorithms 
-                    or crafting clean user interfaces from scratch, I am always pushing my limits and leveling up my craft.
+                    I am a first-year BTech student specializing in Artificial Intelligence and Machine Learning
+                    at Newton School of Technology. I enjoy turning classroom concepts into hands-on projects—from
+                    designing simple web pages with HTML and CSS to exploring Python, operating systems, and
+                    Git workflows. Alongside my college coursework, I also build AI-assisted developer tools like
+                    Patchwork to understand how modern engineering teams debug and ship software.
                 </p>
             </div>
         </section>
 
         <!-- Skills Section -->
         <section id="skills" class="section">
-            <h2 class="section-title">My Tech Stack</h2>
-            <div class="skills-grid">
-                <div class="skill-badge">HTML5</div>
-                <div class="skill-badge">CSS3</div>
-                <div class="skill-badge">Python</div>
-                <div class="skill-badge">Problem Solving</div>
-                <div class="skill-badge">AI & Machine Learning</div>
-                <div class="skill-badge">Git & Command Line</div>
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-list">
+                <span class="skill-item">HTML5</span>
+                <span class="skill-item">CSS3</span>
+                <span class="skill-item">Python</span>
+                <span class="skill-item">Git &amp; GitHub</span>
+                <span class="skill-item">Linux &amp; Command Line</span>
+                <span class="skill-item">AI &amp; ML Foundations</span>
             </div>
         </section>
 
         <!-- Projects Section -->
         <section id="projects" class="section">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-                <article class="project-card">
-                    <h3>Personal Portfolio Website</h3>
-                    <p>A clean, responsive single-page developer portfolio built from scratch using pure HTML5 and CSS3.</p>
-                </article>
-                <article class="project-card">
-                    <h3>Algorithmic Problem Solver</h3>
-                    <p>A collection of clean, optimized Python scripts designed to tackle logical and mathematical challenges.</p>
-                </article>
-                <article class="project-card">
-                    <h3>Data & Signal Analyzer</h3>
-                    <p>Analytical models using mathematical operators to identify patterns and extract structured insights.</p>
-                </article>
-            </div>
+            <h2 class="section-title">Projects</h2>
+
+            <article class="card">
+                <p class="tag">AI &amp; Software Project</p>
+                <h3>Patchwork</h3>
+                <p>
+                    An automated incident diagnosis and patch assistant that analyzes production stack traces
+                    using Gemini, inspects GitHub commit history, and drafts focused code fixes with regression tests.
+                </p>
+                <p class="muted">Tech: TypeScript, Gemini AI, GitHub API, PostgreSQL</p>
+                <a href="https://github.com/jaivardhankotwal-ui/Patchwork-builder" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
+            </article>
+
+            <article class="card">
+                <p class="tag">College Project &bull; Sem 1</p>
+                <h3>The Digital Detective</h3>
+                <p>
+                    A nine-mission technical exploration covering computer basics, terminal commands, operating
+                    systems, number systems, Git version control, and networking with documented Python scripts.
+                </p>
+                <p class="muted">Tech: Python, Command Line, OS Concepts, Git &amp; GitHub</p>
+                <a href="https://github.com/jaivardhankotwal-ui/digital-detective-8089" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
+            </article>
+
+            <article class="card">
+                <p class="tag">College Project &bull; Diwali Assignment</p>
+                <h3>Wireframe Dragon &amp; QR Page</h3>
+                <p>
+                    A Python project combining turtle graphics and the qrcode library to generate a scannable
+                    QR code that launches a live wireframe dragon animation on mobile browsers via HTML.
+                </p>
+                <p class="muted">Tech: Python, Turtle Graphics, QRCode, HTML</p>
+                <a href="https://github.com/jaivardhankotwal-ui/Diwali_worksheet_13b" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
+            </article>
         </section>
 
         <!-- Contact Section -->
         <section id="contact" class="section">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-text">
-                Always open to collaborating on exciting projects, discussing technology, or connecting with fellow developers.
-            </p>
-            <a href="mailto:jaivardhan@example.com" class="btn">Say Hello</a>
+            <h2 class="section-title">Contact</h2>
+            <div class="card">
+                <p>
+                    Always happy to connect, discuss AI &amp; software projects, or collaborate on new ideas.
+                </p>
+                <p class="muted">Email: jaivardhankotwal12@gmail.com</p>
+                <div class="contact-links">
+                    <a href="mailto:jaivardhankotwal12@gmail.com" class="btn">Email Me</a>
+                    <a href="https://github.com/jaivardhankotwal-ui" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+                    <a href="https://www.linkedin.com/in/jai-vardhan-dev-kotwal-5510b143a" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+                </div>
+            </div>
         </section>
+
     </main>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Jai Vardhan Dev Kotwal. Built with pure HTML &amp; CSS.</p>
+        <p>&copy; 2026 Jai Vardhan Dev Kotwal &bull; Built with pure HTML &amp; CSS</p>
     </footer>
 
 </body>
