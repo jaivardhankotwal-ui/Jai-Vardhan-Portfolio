@@ -2,7 +2,7 @@
 
 Personal portfolio and one-page resume for **Jai Vardhan Dev Kotwal**, BTech AI & ML student at Newton School of Technology.
 
-- **Live Portfolio** — https://jaivardhankotwal-ui.github.io/Jai-Vardhan-Portfolio/
+- **Live Portfolio** — https://jai-vardhan-portfolio-iyqb.vercel.app
 - **Resume** — [Download PDF](./Jai-Vardhan-Resume.pdf)
 - **Email** — [jaivardhankotwal12@gmail.com](mailto:jaivardhankotwal12@gmail.com)
 - **LinkedIn** — https://www.linkedin.com/in/jai-vardhan-dev-kotwal-5510b143a
